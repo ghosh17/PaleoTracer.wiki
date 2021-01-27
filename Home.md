@@ -1,7 +1,7 @@
 Welcome to the PaleoTracer wiki!
 
 #####################
-####VERSION: 0.2#####
+####VERSION: 0.9#####
 #####################
 
 ###AUTHOR: ADIT GHOSH###
